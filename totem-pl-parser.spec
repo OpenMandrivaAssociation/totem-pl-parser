@@ -8,10 +8,10 @@
 Summary:	Playlist parser library from the Totem Movie Player
 Name:		totem-pl-parser
 Version:	3.26.7
-Release:	3
+Release:	4
 License:	LGPLv2+
 Group:		System/Libraries
-URL:		https://www.hadess.net/totem.php3
+URL:		https://gitlab.gnome.org/GNOME/totem-pl-parser
 Source0:	https://ftp.gnome.org/pub/GNOME/sources/totem-pl-parser/3.26/%{name}-%{version}.tar.xz
 
 BuildRequires:	gnome-common
